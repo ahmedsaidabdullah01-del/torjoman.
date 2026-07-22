@@ -1,0 +1,15 @@
+{
+	"name": "tarjuman-sync",
+	"main": "./sync-worker.js",
+	"compatibility_date": "2026-05-15",
+	"observability": {
+		"enabled": true
+	},
+	"d1_databases": [
+		{
+			"binding": "DB",
+			"database_name": "tarjuman-quran-db",
+			"database_id": "b3f0c015-0721-4749-b3e5-0814a6385ace"
+		}
+	]
+}
